@@ -26,4 +26,4 @@ We are designing and implementing an android mobile application that allows us t
 * Part 2
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1)
     * UI Mockups and Storyboard Sequences
-    * Object-Oriented Analysis
+    * [Object-Oriented Analysis](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Analysis)
