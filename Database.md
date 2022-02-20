@@ -4,13 +4,13 @@
 email: qracutie@gmail.com\
 first name: qracutie\
 last name: qracutie\
-password: qracutie1234\
+password: qracutie1234
 
 **Firebase Account**\
 user: qracutie@gmail.com\
-project name: QrACutie\
+project name: QrACutie
 
-**Firestore Properties**\
+**Firestore Properties**
 mode: Production Mode\
 permissions: TBD\
 server location: nam5 (us-central)\
