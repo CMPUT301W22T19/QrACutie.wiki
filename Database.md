@@ -14,7 +14,7 @@ project name: QrACutie
 mode: Production Mode\
 permissions: TBD\
 server location: nam5 (us-central)\
-server location type: multi-region\
+server location type: multi-region
 
-# Database Schema\
+# Database Schema
 ...
