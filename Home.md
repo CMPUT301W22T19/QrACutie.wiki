@@ -34,7 +34,7 @@ We are designing and implementing an android mobile application that allows us t
         * [Object-Oriented Analysis](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Analysis) (New QR Code object types added)
     * [Code Base of Prototype](https://github.com/CMPUT301W22T19/QrACutie)
     * [Code Documentation: source code](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/main/java/com/example/qracutie)
-    * Code Documentation: javadoc report
+    * [Code Documentation: javadoc report](https://cmput301w22t19.github.io/javadoc-report/)
     * [Test Cases](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/test/java/com/example/qracutie)
     * [Object-Oriented Design](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Design)
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (same as linked above under TA feedback)
