@@ -1,4 +1,4 @@
-# DB Setup\
+# DB Setup
 
 **Google Account**\
 email: qracutie@gmail.com\
