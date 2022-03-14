@@ -36,7 +36,7 @@ We are designing and implementing an android mobile application that allows us t
     * [Code Documentation: source code](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/main/java/com/example/qracutie)
     * Code Documentation: javadoc report
     * [Test Cases](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/test/java/com/example/qracutie)
-    * Object Oriented Design
+    * [Object-Oriented Design](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Design)
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (same as linked above under TA feedback)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences) (same as linked above under TA feedback)
     * [Sprint Planning records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
