@@ -40,4 +40,3 @@ We are designing and implementing an android mobile application that allows us t
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (same as linked above under TA feedback)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences) (same as linked above under TA feedback)
     * [Sprint Planning records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
-    * Demonstration: Scheduled for Wednesday, March 16th, at 5:30pm
