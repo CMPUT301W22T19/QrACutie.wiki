@@ -27,3 +27,17 @@ We are designing and implementing an android mobile application that allows us t
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences)
     * [Object-Oriented Analysis](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Analysis)
+* Part 3
+    * Addressing TA Feedback
+        * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (Acceptance criteria added)
+        * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences) (Owner page added)
+        * [Object-Oriented Analysis](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Analysis) (New QR Code object types added)
+    * [Code Base of Prototype](https://github.com/CMPUT301W22T19/QrACutie)
+    * [Code Documentation: source code](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/main/java/com/example/qracutie)
+    * Code Documentation: javadoc report
+    * [Test Cases](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/test/java/com/example/qracutie)
+    * Object Oriented Design
+    * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (same as linked above under TA feedback)
+    * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences) (same as linked above under TA feedback)
+    * [Sprint Planning records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
+    * Demonstration: Scheduled for Wednesday, March 16th, at 5:30pm
