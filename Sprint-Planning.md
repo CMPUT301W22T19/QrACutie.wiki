@@ -98,7 +98,7 @@ Attendance:
 - [x] Austin
 
 Area of focus:
-All group members to complete existing user stories before half-way checkpoint.
+All group members to complete existing user stories that will allow us to meet [half-way objectives](https://github.com/CMPUT301W22T19/QrACutie/wiki/Half-Way-Objectives).
 
 Responsibility break down for the next week:
 | Responsibility                                                                     | Assignee      | Completed? |
@@ -116,8 +116,8 @@ Responsibility break down for the next week:
 | US 01.07.01 - Show other players profiles                                          | Austin        | yes        |
 | US 01.06.01 - Show total count of QR codes collected by Player                     | Austin        | yes        |
 | US 01.05.01 - Show Sum of scores for Player                                        | Austin        | yes        |
-| US 01.04.01 - Show highest and lowest scoring QR codes for Player                  | Austin        |            |
-| US 01.03.01 - Remove QR codes from account                                         | Austin        | yes        |
+| US 01.04.01 - Show highest and lowest scoring QR codes for Player                  | Austin        | yes        |
+| US 01.03.01 - Remove QR codes from account                                         | Austin        |            |
 | US 01.02.01 - Show QR codes belonging to player                                    | Austin        | yes        |
 | US 02.01.01 - Allow commenting on QR codes                                         | Noah          | yes        |
 
