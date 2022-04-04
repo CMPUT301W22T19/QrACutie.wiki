@@ -39,10 +39,10 @@ We are designing and implementing an android mobile application that allows us t
     * [Object-Oriented Design](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Design)
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1) (same as linked above under TA feedback)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences) (same as linked above under TA feedback)
-    * [Sprint Planning records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
+    * [Sprint Planning Records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
 * Part 4
     * Addressing TA Feedback
-        * [Sprint Review](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Review)
+        * [Sprint Review Records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Review)
     * [Code Base of Prototype](https://github.com/CMPUT301W22T19/QrACutie)
     * [Javadoc Report](https://cmput301w22t19.github.io/javadoc-report/)
     * [Unit Tests](https://github.com/CMPUT301W22T19/QrACutie/tree/main/app/src/test/java/com/example/qracutie)
@@ -50,4 +50,4 @@ We are designing and implementing an android mobile application that allows us t
     * [Object-Oriented Design](https://github.com/CMPUT301W22T19/QrACutie/wiki/Object-Oriented-Design)
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences)
-    * [Sprint Planning records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
+    * [Sprint Planning Records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
