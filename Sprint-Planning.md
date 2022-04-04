@@ -124,3 +124,101 @@ Responsibility break down for the next week:
 Prepared questions for Rebecca:
 1. What is the best approach for tracking a game-wide leaderboard?
 2. From the demo, what are the biggest application areas that should be improved?
+
+## March 19th
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
+Area of focus:
+Group to assign remainder of existing stories from project backlog. Group to complete approximately half of remaining stories by next sprint planning session.
+
+Responsibility break down for the next week:
+| Responsibility                                                                     | Assignee      | Completed? |
+|------------------------------------------------------------------------------------|---------------|------------|
+| US 07.01.01 - Show game wide high scores                                           | Austin        |            |
+| US 07.02.01 - Estimate player ranking for highest scoring code                     | Austin        |            |
+| US 07.02.01 - Estimate player ranking for total number of QR codes                 | Austin        |            |
+| US 07.02.01 - Estimate player ranking for total number of points                   | Austin        |            |
+| US 09.03.01 - Allow owner to delete players                                        | Saba          |            |
+| US 09.02.01 - Allow owner to delete qr codes                                       | Saba          |            |
+| US 01.03.01 - Allow player to remove qr codes from collection                      | Austin        |            |
+| US 05.03.01 - allow player to search for other users                               | Saba          |            |
+| US 05.01.01 - Search for other players by username                                 | Saba          |            |
+| US 06.01.01 - Search for QR codes using Geo-locations                              | Hetul         |            |
+| US 01.01.01 - Add QR codes to account                                              | Avnish        |            |
+| US 03.01.01 - Generate game status QR code                                         | Noah, Saakshi |            |
+| US 03.02.01 - Generate player login QR code                                        | Noah, Saakshi |            |
+
+Prepared questions for Rebecca:
+1. What does highest scoring "unique" qr code mean?
+2. How should the owner be authenticated for firebase?
+
+## March 26th
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
+Area of focus:
+Group to address TA Feedback from Rebecca. Group to complete remainder of user stories from project backlog.
+
+Responsibility break down for the next week:
+| Responsibility                                                                     | Assignee      | Completed? |
+|------------------------------------------------------------------------------------|---------------|------------|
+| US 07.01.01 - Show game wide high scores                                           | Austin        | yes        |
+| US 07.02.01 - Estimate player ranking for highest scoring code                     | Austin        |            |
+| US 07.02.01 - Estimate player ranking for total number of QR codes                 | Austin        |            |
+| US 07.02.01 - Estimate player ranking for total number of points                   | Austin        |            |
+| US 09.03.01 - Allow owner to delete players                                        | Saba          | yes        |
+| US 09.02.01 - Allow owner to delete qr codes                                       | Saba          | yes        |
+| US 01.03.01 - Allow player to remove qr codes from collection                      | Austin        | yes        |
+| US 05.03.01 - allow player to search for other users                               | Saba          |            |
+| US 05.01.01 - Search for other players by username                                 | Saba          |            |
+| US 06.01.01 - Search for QR codes using Geo-locations                              | Hetul         |            |
+| US 01.01.01 - Add QR codes to account                                              | Avnish        |            |
+| US 03.01.01 - Generate game status QR code                                         | Noah, Saakshi |            |
+| US 03.02.01 - Generate player login QR code                                        | Noah, Saakshi |            |
+
+Prepared questions for Rebecca:
+1. What does it mean that player rank should be an estimate?
+2. Should QR codes be searchable in a list based on geolocation?
+
+## April 2nd
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
+Area of focus:
+Group members to complete any lagging user stories. Group members to add documentation and full testing to all classes. Group to begin preparing final Demo.
+
+Responsibility break down for the next week:
+| Responsibility                                                                     | Assignee      | Completed? |
+|------------------------------------------------------------------------------------|---------------|------------|
+| US 07.01.01 - Show game wide high scores                                           | Austin        | yes        |
+| US 07.02.01 - Estimate player ranking for highest scoring code                     | Austin        | yes        |
+| US 07.02.01 - Estimate player ranking for total number of QR codes                 | Austin        | yes        |
+| US 07.02.01 - Estimate player ranking for total number of points                   | Austin        | yes        |
+| US 09.03.01 - Allow owner to delete players                                        | Saba          | yes        |
+| US 09.02.01 - Allow owner to delete qr codes                                       | Saba          | yes        |
+| US 01.03.01 - Allow player to remove qr codes from collection                      | Austin        | yes        |
+| US 05.03.01 - allow player to search for other users                               | Saba          | yes        |
+| US 05.01.01 - Search for other players by username                                 | Saba          | yes        |
+| US 06.01.01 - Search for QR codes using Geo-locations                              | Hetul         | yes        |
+| US 01.01.01 - Add QR codes to account                                              | Avnish        |            |
+| US 03.01.01 - Generate game status QR code                                         | Noah, Saakshi | yes        |
+| US 03.02.01 - Generate player login QR code                                        | Noah, Saakshi | yes        |
+
+Prepared questions for Rebecca:
+1. How did we do?!
