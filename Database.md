@@ -17,4 +17,4 @@ server location: nam5 (us-central)\
 server location type: multi-region
 
 # Database Schema
-...
+See QrACutie [firebase console](https://console.firebase.google.com/) for full schema report (Authentication required)
