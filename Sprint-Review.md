@@ -1,1 +1,30 @@
-We began recording our sprint review discussion after receiving TA Feedback on March 22nd!
+**We began recording our sprint review discussion after receiving TA Feedback on March 22nd!**
+
+## March 23
+What went well:
+* All group members made some contribution to the project
+* all group members were present and attentive at team meetings
+* we met all deliverables for the halfway checkpoint
+
+What did not go well:
+* there was too much time spent in dealing with merge conflicts
+* we cut it to close to the deadline in submitting or assignment
+
+How can we improve:
+* team members should commit and merge their code more frequently, to lower the cost of integration
+* we should have a working demo ready at least two days before the next deadline
+
+## March 30
+What went well:
+* almost all user stories are either in progress or close to completion
+* team mate collaboration is at an all time high
+
+What did not go well:
+* we will be cutting it close to having all deliverables ready by Monday
+* further clarification is needed for some user stories
+
+How can we improve:
+* team must anticipate last minute costs of integration and complete work in advance of next deadline
+* in the future, we will get full clarity on all user stories from the professor prior to commencing work on them
+
+## March 4
