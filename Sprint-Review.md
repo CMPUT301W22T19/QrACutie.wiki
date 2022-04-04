@@ -1,6 +1,14 @@
 **We began recording our sprint review discussion after receiving TA Feedback on March 22nd!**
 
 ## March 23
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
 What went well:
 * All group members made some contribution to the project
 * all group members were present and attentive at team meetings
@@ -15,6 +23,14 @@ How can we improve:
 * we should have a working demo ready at least two days before the next deadline
 
 ## March 30
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
 What went well:
 * almost all user stories are either in progress or close to completion
 * team mate collaboration is at an all time high
