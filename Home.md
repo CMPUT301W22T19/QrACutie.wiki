@@ -51,3 +51,6 @@ We are designing and implementing an android mobile application that allows us t
     * [Product Backlog](https://github.com/CMPUT301W22T19/QrACutie/projects/1)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T19/QrACutie/wiki/UI-Mockups-and-Storyboard-Sequences)
     * [Sprint Planning Records](https://github.com/CMPUT301W22T19/QrACutie/wiki/Sprint-Planning)
+
+# Project Status
+Fully Complete, Fully tested!
