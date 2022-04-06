@@ -44,3 +44,22 @@ How can we improve:
 * in the future, we will get full clarity on all user stories from the professor prior to commencing work on them
 
 ## March 4
+Attendance:
+- [x] Hetul
+- [x] Saba
+- [x] Noah
+- [x] Saakshi
+- [x] Avnish
+- [x] Austin
+
+What went well:
+* almost everything!
+* we are very proud of the effort our group put in (over 7,000 lines of code!)
+
+What did not go well:
+* testing felt a little-bit last minute, though we did end up achieving good code coverage
+* the Firestore database storage capacity was exceeded on a particular day
+
+How can we improve:
+* test driven development could help us make testing a priority in the future
+* closer monitoring of database limits could help prevent exceeding the limits
